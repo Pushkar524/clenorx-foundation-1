@@ -49,7 +49,7 @@ export default function Navbar() {
       )}
     >
       {/* top header removed per request */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-4 lg:gap-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4 lg:gap-6">
         {/* Logo */}
         <a href="#home" aria-label="ClenorX Foundation home" className="flex items-center shrink-0 group">
           <span
