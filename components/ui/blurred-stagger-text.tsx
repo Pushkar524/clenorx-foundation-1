@@ -34,6 +34,9 @@ export const BlurredStagger = ({
     },
   };
 
+  const words = headingText.split(" ");
+  let charIndex = 0;
+
   return (
     <div className="overflow-visible">
       <motion.h1
@@ -41,16 +44,23 @@ export const BlurredStagger = ({
         initial="hidden"
         animate="show"
         className={className}
-        style={{ overflowWrap: "break-word", wordBreak: "break-word" }}
       >
-        {headingText.split("").map((char, index) => (
-          <motion.span
-            key={index}
-            variants={letterAnimation}
-            transition={{ duration: 0.55 }}
-          >
-            {char === " " ? "\u00A0" : char}
-          </motion.span>
+        {words.map((word, wordIdx) => (
+          <span key={wordIdx} style={{ whiteSpace: "nowrap" }}>
+            {word.split("").map((char) => {
+              const idx = charIndex++;
+              return (
+                <motion.span
+                  key={idx}
+                  variants={letterAnimation}
+                  transition={{ duration: 0.55 }}
+                >
+                  {char}
+                </motion.span>
+              );
+            })}
+            {wordIdx < words.length - 1 && (() => { charIndex++; return " "; })()}
+          </span>
         ))}
       </motion.h1>
     </div>

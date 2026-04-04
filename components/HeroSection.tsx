@@ -2,23 +2,22 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Archivo_Black } from "next/font/google";
+import { Poppins } from "next/font/google";
 import { BlurredStagger } from "@/components/ui/blurred-stagger-text";
 
-const archivoBlack = Archivo_Black({
+const poppins = Poppins({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["700"],
   display: "swap",
 });
 
 export default function HeroSection() {
-  const companyName = "ClenorX Foundation";
 
   return (
-    <section id="home" className="relative min-h-screen overflow-hidden bg-transparent pt-4 lg:pt-8">
+    <section id="home" className="relative overflow-hidden bg-transparent pt-4 lg:pt-8">
 
       {/* ── Main grid ── */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-[calc(100vh-5rem)] flex items-start">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-start">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center w-full pt-6 lg:pt-12 pb-12 lg:pb-0">
 
           {/* LEFT: Text content */}
@@ -30,8 +29,8 @@ export default function HeroSection() {
               className="mb-6 mt-0"
             >
               <BlurredStagger
-                text={companyName}
-                className={`${archivoBlack.className} text-[clamp(1.1rem,5.5vw,3.75rem)] leading-tight tracking-tight text-slate-900 dark:text-slate-50 [text-shadow:0_2px_10px_rgba(15,23,42,0.14)] whitespace-nowrap`}
+                text="ClenorX Foundation"
+                className={`${poppins.className} text-4xl sm:text-5xl lg:text-6xl leading-tight tracking-tight text-slate-900 dark:text-slate-50 [text-shadow:0_2px_10px_rgba(15,23,42,0.14)] font-bold`}
               />
               <div className="w-24 h-1 rounded-full bg-orange-500/80 mt-4" />
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-4 max-w-lg font-medium">
