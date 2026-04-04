@@ -35,12 +35,13 @@ export const BlurredStagger = ({
   };
 
   return (
-    <div>
+    <div className="overflow-visible">
       <motion.h1
         variants={container}
         initial="hidden"
         animate="show"
         className={className}
+        style={{ overflowWrap: "break-word", wordBreak: "break-word" }}
       >
         {headingText.split("").map((char, index) => (
           <motion.span

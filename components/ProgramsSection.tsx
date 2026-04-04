@@ -11,7 +11,7 @@ const PROGRAMS = [
     role: "Children & Students",
     quote:
       "Classroom sessions teaching saving, budgeting, and smart money habits.",
-    imageSrc: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=800&q=80&fit=crop",
+    imageSrc: "https://cdn.pixabay.com/photo/2019/08/22/04/16/indian-4422461_1280.jpg",
   },
   {
     id: 2,
@@ -27,7 +27,7 @@ const PROGRAMS = [
     role: "SHG & Communities",
     quote:
       "Financial camps covering savings, micro-finance, and income growth.",
-    imageSrc: "https://images.unsplash.com/photo-1594608661623-aa0bd3a69d98?w=800&q=80&fit=crop",
+    imageSrc: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80&fit=crop",
   },
 ];
 

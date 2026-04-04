@@ -31,7 +31,7 @@ export default function HeroSection() {
             >
               <BlurredStagger
                 text={companyName}
-                className={`${archivoBlack.className} text-4xl sm:text-5xl xl:text-6xl leading-tight tracking-tight text-slate-900 dark:text-slate-50 [text-shadow:0_2px_10px_rgba(15,23,42,0.14)]`}
+                className={`${archivoBlack.className} text-[clamp(1.1rem,5.5vw,3.75rem)] leading-tight tracking-tight text-slate-900 dark:text-slate-50 [text-shadow:0_2px_10px_rgba(15,23,42,0.14)] whitespace-nowrap`}
               />
               <div className="w-24 h-1 rounded-full bg-orange-500/80 mt-4" />
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-4 max-w-lg font-medium">
@@ -82,8 +82,8 @@ export default function HeroSection() {
                 style={{ borderRadius: "40% 60% 60% 40% / 40% 40% 60% 60%", minHeight: 420 }}
               >
                 <Image
-                  src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=85"
-                  alt="Happy children"
+                  src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?w=800&q=85"
+                  alt="Rural children in village"
                   width={600}
                   height={520}
                   className="w-full h-[420px] sm:h-[500px] object-cover object-center"
@@ -97,38 +97,7 @@ export default function HeroSection() {
                 />
               </div>
 
-              {/* Floating stat cards */}
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -bottom-2 -left-2 sm:-bottom-4 sm:-left-6 bg-white rounded-2xl shadow-xl px-5 py-3 border border-orange-100 flex items-center gap-3"
-              >
-                <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: "#FEF3C7" }}>
-                  <svg viewBox="0 0 24 24" fill="#F59E0B" className="w-5 h-5">
-                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-                  </svg>
-                </div>
-                <div>
-                  <div className="font-extrabold text-lg leading-none" style={{ color: "#1E3A5F" }}>10,000+</div>
-                  <div className="text-xs text-slate-500 font-medium">Lives Impacted</div>
-                </div>
-              </motion.div>
 
-              <motion.div
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-                className="absolute -top-2 -right-2 sm:-top-4 sm:-right-4 bg-white rounded-2xl shadow-xl px-5 py-3 border border-blue-100 flex items-center gap-3"
-              >
-                <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: "#DBEAFE" }}>
-                  <svg viewBox="0 0 24 24" fill="#3B82F6" className="w-5 h-5">
-                    <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z" />
-                  </svg>
-                </div>
-                <div>
-                  <div className="font-extrabold text-lg leading-none" style={{ color: "#1E3A5F" }}>200+</div>
-                  <div className="text-xs text-slate-500 font-medium">Workshops</div>
-                </div>
-              </motion.div>
             </div>
           </motion.div>
 

@@ -206,7 +206,7 @@ export default function AboutUsSection({
   return (
     <section
       ref={sectionRef}
-      className="w-full py-12 px-4 overflow-hidden relative bg-transparent text-slate-900 dark:text-white"
+      className="w-full pt-8 pb-2 px-4 relative bg-transparent text-slate-900 dark:text-white"
     >
       {/* Decorative blobs */}
       <motion.div className="absolute top-20 left-10 w-64 h-64 rounded-full blur-3xl" style={{ background: "rgba(245,158,11,0.08)", y: y1, rotate: rotate1 }} />
@@ -229,21 +229,21 @@ export default function AboutUsSection({
           <motion.div className="h-1 bg-orange-500" initial={{ width: 0 }} animate={{ width: 96 }} transition={{ duration: 1, delay: 0.5 }} />
         </motion.div>
 
-        <motion.p className="text-center max-w-2xl mx-auto mb-16 opacity-80 text-slate-700 dark:text-slate-300" variants={itemVariants}>
+        <motion.p className="text-center max-w-2xl mx-auto mb-8 opacity-80 text-slate-700 dark:text-slate-300" variants={itemVariants}>
           {description}
         </motion.p>
 
         {/* 2-column grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-14 relative items-start">
           {/* Left */}
-          <div className="space-y-16">
+          <div className="space-y-10">
             {leftServices.map((service, index) => (
               <ServiceItem key={`left-${index}`} icon={service.icon} secondaryIcon={service.secondaryIcon} title={service.title} description={service.description} delay={index * 0.2} direction="left" />
             ))}
           </div>
 
           {/* Right */}
-          <div className="space-y-16">
+          <div className="space-y-10">
             {rightServices.map((service, index) => (
               <ServiceItem key={`right-${index}`} icon={service.icon} secondaryIcon={service.secondaryIcon} title={service.title} description={service.description} delay={index * 0.2} direction="right" />
             ))}
@@ -267,7 +267,7 @@ export default function AboutUsSection({
 
         {/* CTA */}
         <motion.div
-          className="mt-8 p-8 rounded-xl flex flex-col md:flex-row items-center justify-between gap-6 text-white bg-gradient-to-r from-orange-500 to-orange-600 dark:from-orange-600 dark:to-orange-700"
+          className="mt-4 p-6 rounded-xl flex flex-col md:flex-row items-center justify-between gap-6 text-white bg-gradient-to-r from-orange-500 to-orange-600 dark:from-orange-600 dark:to-orange-700"
           initial={{ opacity: 0, y: 30 }}
           animate={isStatsInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.8, delay: 0.5 }}

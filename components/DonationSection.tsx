@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Copy, CheckCheck, Heart, QrCode, Check } from "lucide-react";
+import { Copy, CheckCheck, Heart, Check } from "lucide-react";
 import Image from "next/image";
 import { toast } from "sonner";
 import { useLang } from "@/components/LangProvider";
@@ -25,7 +25,6 @@ export default function DonationSection() {
   const [copied, setCopied] = useState<string | null>(null);
   const [selectedAmount, setSelectedAmount] = useState<number | null>(500);
   const [customAmount, setCustomAmount] = useState("");
-  const [showQR, setShowQR] = useState(false);
 
   const copyToClipboard = (value: string, label: string) => {
     navigator.clipboard.writeText(value).then(() => {
@@ -111,7 +110,7 @@ export default function DonationSection() {
             </div>
 
             {/* Impact info */}
-            <div className="space-y-3 mb-6">
+            <div className="space-y-3">
               {[
                 { amount: 100, impact: "Provides learning material for 1 child" },
                 { amount: 500, impact: "Sponsors a rural workshop session" },
@@ -123,15 +122,6 @@ export default function DonationSection() {
                 </div>
               ))}
             </div>
-
-            <button
-              onClick={() => setShowQR(true)}
-              className="w-full py-3.5 rounded-2xl text-white font-semibold flex items-center justify-center gap-2 shadow-lg hover:opacity-95 transition-opacity"
-              style={{ background: "#F59E0B" }}
-            >
-              <QrCode size={20} />
-              Donate via UPI QR
-            </button>
           </motion.div>
 
           {/* Bank details */}
@@ -175,38 +165,6 @@ export default function DonationSection() {
           </motion.div>
         </div>
 
-        {/* QR Modal */}
-        {showQR && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4"
-            onClick={() => setShowQR(false)}
-          >
-            <motion.div
-              initial={{ scale: 0.8 }}
-              animate={{ scale: 1 }}
-              className="bg-white dark:bg-slate-800 rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <h3 className="text-xl font-bold text-slate-800 dark:text-white mb-2">Scan to Donate</h3>
-              <p className="text-slate-500 dark:text-slate-400 text-sm mb-6">Use any UPI app to scan and donate</p>
-              {/* QR Code placeholder (in production, generate real QR) */}
-              <div className="w-48 h-48 mx-auto rounded-2xl flex items-center justify-center mb-4 shadow-xl" style={{ background: "linear-gradient(135deg, #F59E0B, #3B82F6)" }}>
-                <QrCode className="text-white" size={80} />
-              </div>
-              <p className="font-bold text-orange-500 text-lg mb-2">clenorx@sbi</p>
-              <p className="text-slate-500 text-sm mb-6">Amount: ₹{customAmount || selectedAmount || "—"}</p>
-              <button
-                onClick={() => setShowQR(false)}
-                className="px-8 py-3 text-white rounded-2xl font-semibold transition-colors"
-                style={{ background: "#F59E0B" }}
-              >
-                Close
-              </button>
-            </motion.div>
-          </motion.div>
-        )}
       </div>
     </section>
   );

@@ -129,7 +129,7 @@ export default function AboutSection() {
         title="What We Stand For"
         description="Our goal, vision, mission and approach — the values that drive every workshop, camp and community we touch across Karnataka."
         testimonials={ABOUT_CARDS}
-        className="py-8 sm:py-16"
+        className="py-4 sm:py-8"
       />
     </section>
   );
