@@ -146,20 +146,6 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-6 pb-5 text-center text-sm text-slate-400">
-          <p>
-            Designed By{" "}
-            <a
-                href="https://thenexturl.com"
-              target="_blank"
-              rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-300 font-semibold text-base link-glow"
-            >
-              TheNextUrl
-            </a>
-          </p>
-        </div>
-
         {/* Bottom bar */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
           <p>{t.footer_rights}</p>
@@ -168,6 +154,20 @@ export default function Footer() {
             <a href="#" className="hover:text-slate-300 transition-colors">Terms of Use</a>
             <a href="#" className="hover:text-slate-300 transition-colors">80G Certificate</a>
           </div>
+        </div>
+
+        <div className="pt-6 pb-2 text-center text-sm text-slate-400">
+          <p>
+            Designed By{" "}
+            <a
+              href="https://thenexturl.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-400 hover:text-blue-300 font-semibold text-base"
+            >
+              TheNextUrl
+            </a>
+          </p>
         </div>
       </div>
     </footer>
