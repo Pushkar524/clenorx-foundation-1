@@ -117,7 +117,7 @@ export default function RootLayout({
                 "https://www.facebook.com/ClenorXFoundation",
                 "https://twitter.com/ClenorXStudio",
                 "https://www.instagram.com/clenorx.foundation",
-                "https://www.linkedin.com/company/clenorxfoundation",
+                "https://www.linkedin.com/company/113008980",
                 "https://www.youtube.com/@ClenorXFoundation",
               ],
             }),

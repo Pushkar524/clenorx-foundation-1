@@ -20,7 +20,7 @@ const SOCIALS = [
   { icon: Facebook, href: "https://www.facebook.com/ClenorXFoundation", label: "Facebook", color: "hover:bg-blue-600" },
   { icon: Twitter, href: "https://twitter.com/ClenorXStudio", label: "Twitter / X", color: "hover:bg-sky-500" },
   { icon: Instagram, href: "https://www.instagram.com/clenorx.foundation", label: "Instagram", color: "hover:bg-pink-600" },
-  { icon: Linkedin, href: "https://www.linkedin.com/company/clenorxfoundation", label: "LinkedIn", color: "hover:bg-blue-700" },
+  { icon: Linkedin, href: "https://www.linkedin.com/company/113008980", label: "LinkedIn", color: "hover:bg-blue-700" },
   { icon: Youtube, href: "https://www.youtube.com/@ClenorXFoundation", label: "YouTube", color: "hover:bg-red-600" },
 ];
 
